@@ -1,6 +1,6 @@
 # 2023COLMO环蠡湖半程马拉松
 
-This page summarizes the race media published by Race-Photos.
+This page summarizes the race media published by Race-Photos and renders the hosted media inline.
 
 - Gallery: [Open race page](https://laqieer.github.io/Race-Photos/#2023COLMO%E7%8E%AF%E8%A0%A1%E6%B9%96%E5%8D%8A%E7%A8%8B%E9%A9%AC%E6%8B%89%E6%9D%BE)
 - Date: 2023-11-05
@@ -15,8 +15,13 @@ This page summarizes the race media published by Race-Photos.
 | --- | ---: | ---: | ---: | --- | --- |
 | ihuipao | 1 | 1 | 0 | [release media-2023-ihuipao-b770682581](https://github.com/laqieer/Race-Photos/releases/tag/media-2023-ihuipao-b770682581) | [external_media.json](https://github.com/laqieer/Race-Photos/blob/main/docs/images/2023COLMO%E7%8E%AF%E8%A0%A1%E6%B9%96%E5%8D%8A%E7%A8%8B%E9%A9%AC%E6%8B%89%E6%9D%BE/ihuipao/external_media.json) |
 
+## Media
+
+### ihuipao
+
+<a href="https://github.com/laqieer/Race-Photos/releases/download/media-2023-ihuipao-b770682581/20231105_125850_656efeeeda1cd.jpg"><img src="https://github.com/laqieer/Race-Photos/releases/download/media-2023-ihuipao-b770682581/20231105_125850_656efeeeda1cd.jpg" alt="20231105_125850_656efeeeda1cd.jpg" title="20231105_125850_656efeeeda1cd.jpg" width="320" /></a>
+
 ## Notes
 
 - Media binaries are hosted as GitHub release assets.
 - Race metadata remains in the main repository via `race_info.json`, `photos_list.json`, and `external_media.json`.
-
