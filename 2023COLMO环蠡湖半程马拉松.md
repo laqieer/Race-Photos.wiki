@@ -19,7 +19,7 @@ This page summarizes the race media published by Race-Photos and renders the hos
 
 ### ihuipao
 
-<a href="https://github.com/laqieer/Race-Photos/releases/download/media-2023-ihuipao-b770682581/20231105_125850_656efeeeda1cd.jpg"><img src="https://github.com/laqieer/Race-Photos/releases/download/media-2023-ihuipao-b770682581/20231105_125850_656efeeeda1cd.jpg" alt="20231105_125850_656efeeeda1cd.jpg" title="20231105_125850_656efeeeda1cd.jpg" width="320" /></a>
+[![20231105_125850_656efeeeda1cd.jpg](https://github.com/laqieer/Race-Photos/releases/download/media-2023-ihuipao-b770682581/20231105_125850_656efeeeda1cd.jpg "20231105_125850_656efeeeda1cd.jpg")](https://github.com/laqieer/Race-Photos/releases/download/media-2023-ihuipao-b770682581/20231105_125850_656efeeeda1cd.jpg)
 
 ## Notes
 
