@@ -1,3 +1,5 @@
+<!-- generated-by: generate_wiki.py; do not edit manually -->
+
 # 2023COLMO环蠡湖半程马拉松
 
 This page summarizes the race media published by Race-Photos and renders the hosted media inline.
