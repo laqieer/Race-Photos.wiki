@@ -7,7 +7,7 @@ This page summarizes the race media published by Race-Photos and renders the hos
 - Gallery: [Open race page](https://laqieer.github.io/Race-Photos/#2023COLMO%E7%8E%AF%E8%A0%A1%E6%B9%96%E5%8D%8A%E7%A8%8B%E9%A9%AC%E6%8B%89%E6%9D%BE)
 - Date: 2023-11-05
 - Location: 无锡, 江苏, 中国
-- GPX route: [routes/2023COLMO环蠡湖半程马拉松.gpx](https://laqieer.github.io/Race-Photos/routes/2023COLMO环蠡湖半程马拉松.gpx)
+- GPX route: [routes/2023COLMO环蠡湖半程马拉松.gpx](https://laqieer.github.io/Race-Photos/routes/2023COLMO%E7%8E%AF%E8%A0%A1%E6%B9%96%E5%8D%8A%E7%A8%8B%E9%A9%AC%E6%8B%89%E6%9D%BE.gpx)
 - Strava: [Activity link](https://www.strava.com/activities/11400242067)
 - Media items: 1 (1 photos, 0 videos)
 
