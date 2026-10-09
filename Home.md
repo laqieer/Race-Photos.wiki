@@ -6,6 +6,7 @@ Race pages mirror the published gallery and document which release assets back e
 
 | Race | Date | Sources | Media items |
 | --- | --- | ---: | ---: |
+| [WSE10KOPEN·南京站](WSE10KOPEN·南京站) | 2026-10-01 | 1 | 22 |
 | [2026中国田径协会10公里精英赛_苏州_漕湖站](2026中国田径协会10公里精英赛_苏州_漕湖站) | 2026-09-27 | 3 | 152 |
 | [2026运满满10KM城市联赛_盐城站](2026运满满10KM城市联赛_盐城站) | 2026-09-19 | 2 | 34 |
 | [2026Astra5K系列赛_慈溪站](2026Astra5K系列赛_慈溪站) | 2026-08-15 | 1 | 3 |
