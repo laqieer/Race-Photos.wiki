@@ -6,6 +6,7 @@ Race pages mirror the published gallery and document which release assets back e
 
 | Race | Date | Sources | Media items |
 | --- | --- | ---: | ---: |
+| [2026兴化马拉松](2026兴化马拉松) | 2026-10-18 | 2 | 72 |
 | [2026爱慕粉红公益跑](2026爱慕粉红公益跑) | 2026-10-17 | 1 | 10 |
 | [2026建行杯浙江省城市路跑联赛_体和友绍兴站](2026建行杯浙江省城市路跑联赛_体和友绍兴站) | 2026-10-11 | 1 | 6 |
 | [WSE10KOPEN·南京站](WSE10KOPEN·南京站) | 2026-10-01 | 1 | 22 |
